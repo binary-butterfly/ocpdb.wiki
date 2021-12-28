@@ -1,0 +1,1 @@
+Die Open ChargePoint DataBase, kurz OCBDB, sammelt Live-Ladesäulendaten aus so vielen Quellen wie möglich Daten ein und stellt sie als Tile Layer dem Projekt [stadtnavi.de](https://stadtnavi.de). Gleichzeitigt zeigt die OCPDB mit einem zweiten Layer bestehend aus den Daten der Bundesnetzagentur die Notwendigkeit von öffentlichen Daten und öffentlicher Daten-Infrastruktur.
