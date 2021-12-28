@@ -6,7 +6,7 @@ Auf der Open ChargePoint DataBase werden folgende Datensätze verwendet:
 
 Die Daten der Bundesnetzagentur sind statisch und enthalten viele Fehler. Sie haben zudem keine Verknüpfung zur EVSE-ID, dem zentralen Identifier für Ladeinfrastruktur. Sie werden auf der Karte grau angezeigt.
 
-Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
+Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)  
 Quelle: [bundesnetzagentur.de](https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/E-Mobilitaet/Ladesaeulenkarte/start.html)
 
 ## ChargeIT
@@ -19,7 +19,7 @@ Quelle: [chargeit-mobility.com](https://www.chargeit-mobility.com)
 
 Die Daten von Giro-e enthalten Live-Daten aller Säulen, die über das technische Backend von Giro-e angebunden sind.
 
-Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
+Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)  
 Quelle: [giro-e.de](https://giro-e.de)
 
 ## Ladenetz
@@ -27,3 +27,9 @@ Quelle: [giro-e.de](https://giro-e.de)
 Die Daten von Ladenetz enthalten Live-Daten aller von Ladenetz betreuter öffentlicher Säulen aus ganz Deutschland.
 
 Quelle: [ladenetz.de](https://ladenetz.de)
+
+## Stadtnavi
+
+Die Daten von Stadtnavi befinden sich auf Github und sind mithilfe von ThingsBoard um dynamische Parkplatz-Stati angereichterte statische Ladesäulend-Daten.
+
+Quelle: [stadtnavi.de](https://stadtnavi.de)
