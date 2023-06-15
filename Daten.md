@@ -27,9 +27,11 @@ Quelle: [giro-e.de](https://giro-e.de)
 Die Daten von Ladenetz enthalten Live-Daten aller von Ladenetz betreuter öffentlicher Säulen aus ganz Deutschland.
 
 Quelle: [ladenetz.de](https://ladenetz.de)
+Datenstandard: [OCHP](https://github.com/e-clearing-net/OCHP/) 1.4
 
 ## Stadtnavi
 
 Die Daten von Stadtnavi befinden sich auf Github und sind mithilfe von ThingsBoard um dynamische Parkplatz-Stati angereichterte statische Ladesäulend-Daten.
 
 Quelle: [stadtnavi.de](https://stadtnavi.de)
+Datenstandard: [OCPI](https://github.com/ocpi/ocpi) 2.2
